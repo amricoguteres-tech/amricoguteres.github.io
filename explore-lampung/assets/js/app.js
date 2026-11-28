@@ -17,6 +17,7 @@
       app.initDialogs,
       app.initConsult,
       app.initCredits,
+      app.initPortal,
     ].forEach(function (step) {
       if (typeof step !== "function") return;
       try {

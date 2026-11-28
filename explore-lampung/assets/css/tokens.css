@@ -3,7 +3,7 @@
   --ocean: #103c52;
   --ocean-deep: #0a2735;
   --teal: #167d80;
-  --cream: #faf8f1;
+  --cream: #f7f8f5;
   --cream-dim: #f1ece0;
   --gold: #e9ad45;
   --forest: #315c46;
@@ -18,7 +18,7 @@
   /* Keep editorial surfaces crisp while controls have a softer edge. */
   --r-sm: 2px;
   --r-md: 5px;
-  --r-button: 8px;
+  --r-button: 6px;
   --r-card: 12px;
   --r-pill: 999px;
 
@@ -37,8 +37,8 @@
   --measure: 62ch;
   --max: 1220px;
 
-  --font-display: "Fraunces", "Iowan Old Style", Georgia, "Times New Roman", serif;
-  --font-body: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-display: "Manrope", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
 
   --shadow-panel: 0 18px 42px -26px rgba(10, 39, 53, 0.55);
   --shadow-bar: 0 1px 0 rgba(16, 60, 82, 0.1);

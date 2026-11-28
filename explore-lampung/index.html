@@ -23,7 +23,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap"
       rel="stylesheet"
     />
 
@@ -39,6 +39,7 @@
     <link rel="stylesheet" href="assets/css/features/about.css" />
     <link rel="stylesheet" href="assets/css/features/cta-footer.css" />
     <link rel="stylesheet" href="assets/css/features/reveal.css" />
+    <link rel="stylesheet" href="assets/css/features/portal.css" />
 
     <script>
       document.documentElement.classList.add("js");
@@ -81,43 +82,12 @@
         <nav class="nav-desktop" aria-label="Navigasi utama">
           <ul>
             <li><a href="#beranda">Beranda</a></li>
-            <li>
-              <details class="nav-drop" id="nav-drop">
-                <summary>
-                  Destinasi
-                  <svg
-                    class="nav-drop__chev"
-                    viewBox="0 0 10 10"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    aria-hidden="true"
-                  >
-                    <path d="M1.5 3.5 5 7l3.5-3.5" />
-                  </svg>
-                </summary>
-                <div class="nav-drop__menu">
-                  <p class="nav-drop__note">Pilih minat perjalanan</p>
-                  <ul>
-                    <li><a href="#destinasi" data-dest-jump="Semua">Semua destinasi</a></li>
-                    <li><a href="#destinasi" data-dest-jump="Wisata Bahari">Wisata bahari</a></li>
-                    <li><a href="#destinasi" data-dest-jump="Wisata Alam">Wisata alam</a></li>
-                    <li><a href="#destinasi" data-dest-jump="Wisata Konservasi">Wisata konservasi</a></li>
-                    <li><a href="#destinasi" data-dest-jump="Wisata Budaya">Wisata budaya</a></li>
-                    <li><a href="#destinasi" data-dest-jump="Wisata Keluarga">Wisata keluarga</a></li>
-                    <li><a href="#destinasi" data-dest-jump="Wisata Petualangan">Wisata petualangan</a></li>
-                    <li><a href="#destinasi" data-dest-jump="Wisata Fotografi">Wisata fotografi</a></li>
-                  </ul>
-                </div>
-              </details>
-            </li>
-            <li><a href="#manfaat">Manfaat</a></li>
-            <li><a href="#paket">Paket Wisata</a></li>
-            <li><a href="#panduan">Panduan Perjalanan</a></li>
+            <li><a href="#destinasi">Destinasi</a></li>
+            <li><a href="#pengalaman">Pengalaman</a></li>
+            <li><a href="#panduan">Rencanakan Perjalanan</a></li>
+            <li><a href="#budaya">Budaya &amp; Kuliner</a></li>
             <li><a href="#umkm">UMKM</a></li>
-            <li><a href="#budaya">Budaya &amp; Cerita</a></li>
             <li><a href="#event">Agenda</a></li>
-            <li><a href="#tentang">Tentang Kami</a></li>
           </ul>
         </nav>
 
@@ -149,54 +119,85 @@
         <ul>
           <li><a href="#beranda">Beranda</a></li>
           <li><a href="#destinasi">Destinasi</a></li>
-          <li><a href="#manfaat">Manfaat</a></li>
-          <li><a href="#paket">Paket Wisata</a></li>
-          <li><a href="#panduan">Panduan Perjalanan</a></li>
+          <li><a href="#pengalaman">Pengalaman</a></li>
+          <li><a href="#panduan">Rencanakan Perjalanan</a></li>
+          <li><a href="#budaya">Budaya &amp; Kuliner</a></li>
           <li><a href="#umkm">UMKM</a></li>
-          <li><a href="#budaya">Budaya &amp; Cerita</a></li>
           <li><a href="#event">Agenda</a></li>
-          <li><a href="#tentang">Tentang Kami</a></li>
         </ul>
       </nav>
     </header>
 
     <main id="main">
       <section class="hero" id="beranda" aria-labelledby="hero-title">
-        <div class="hero__background" aria-hidden="true">
-          <video
-            class="hero__video"
-            muted
-            loop
-            playsinline
-            preload="none"
-            poster="assets/img/pahawang.jpg"
-            tabindex="-1"
-          >
-            <source
-              src="https://www.image2url.com/r2/default/videos/1795760032020-12458fc2-eb62-4a24-9ffd-88fcf23109d6.mp4"
-              type="video/mp4"
+        <div class="hero__slides" data-hero-slides>
+          <article class="hero-slide is-active" data-hero-slide>
+            <img
+              class="hero-slide__image"
+              src="assets/img/pahawang.jpg"
+              width="1920"
+              height="1280"
+              alt="Perairan tropis Pulau Pahawang"
+              fetchpriority="high"
             />
-          </video>
+            <div class="hero-slide__scrim" aria-hidden="true"></div>
+          </article>
+          <article class="hero-slide" data-hero-slide>
+            <img
+              class="hero-slide__image"
+              src="assets/img/gigi-hiu.jpg"
+              width="960"
+              height="540"
+              alt="Lanskap Pantai Gigi Hiu"
+              loading="lazy"
+            />
+            <div class="hero-slide__scrim" aria-hidden="true"></div>
+          </article>
+          <article class="hero-slide" data-hero-slide>
+            <img
+              class="hero-slide__image"
+              src="assets/img/tari-sigeh.jpg"
+              width="1280"
+              height="720"
+              alt="Tari Sigeh Pengunten dari Lampung"
+              loading="lazy"
+            />
+            <div class="hero-slide__scrim" aria-hidden="true"></div>
+          </article>
         </div>
-        <div class="wrap">
-          <div class="hero__grid">
-            <div class="hero__lead">
-              <p class="hero__eyebrow">Provinsi Lampung, Sumatra</p>
-              <h1 id="hero-title">Explore Lampung</h1>
-              <p class="hero__sub">
-                Jelajahi keindahan alam, kekayaan budaya, dan pengalaman perjalanan yang tak
-                terlupakan.
-              </p>
-              <p class="hero__desc">
-                Temukan pesona pantai, pulau tropis, wisata alam, kuliner khas, hingga cerita
-                budaya yang membuat Lampung layak dijelajahi.
-              </p>
-              <div class="hero__actions">
-                <a class="btn btn--primary" href="#destinasi">Jelajahi Destinasi</a>
-                <a class="btn" href="#paket">Lihat Paket Wisata</a>
-              </div>
+
+        <div class="wrap hero__grid">
+          <div class="hero__lead">
+            <p class="hero__eyebrow">Discover Lampung</p>
+            <h1 id="hero-title">Temukan Keindahan yang Tersembunyi di Lampung</h1>
+            <p class="hero__desc">
+              Dari perairan tropis dan lanskap alam hingga warisan budaya yang kaya, temukan
+              pengalaman perjalanan yang berbeda di setiap sudut Lampung.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#destinasi">Jelajahi Destinasi</a>
+              <a class="btn btn--glass" href="#panduan">Rencanakan Perjalanan</a>
             </div>
           </div>
+
+          <aside class="hero__location" aria-label="Lokasi unggulan">
+            <p class="hero__location-kicker">Destinasi unggulan</p>
+            <h2 data-hero-location>Pulau Pahawang</h2>
+            <p data-hero-location-desc>Pesawaran, Teluk Lampung</p>
+            <a data-hero-location-link href="destinations/pulau-pahawang.html">
+              Lihat Pulau Pahawang
+            </a>
+          </aside>
+        </div>
+
+        <div class="hero__controls">
+          <button type="button" data-hero-prev aria-label="Tampilkan destinasi sebelumnya">Sebelumnya</button>
+          <div class="hero__dots" aria-label="Pilih destinasi unggulan">
+            <button type="button" class="is-active" data-hero-dot="0" aria-label="Pulau Pahawang" aria-current="true"></button>
+            <button type="button" data-hero-dot="1" aria-label="Pantai Gigi Hiu"></button>
+            <button type="button" data-hero-dot="2" aria-label="Budaya Lampung"></button>
+          </div>
+          <button type="button" data-hero-next aria-label="Tampilkan destinasi berikutnya">Berikutnya</button>
         </div>
       </section>
 
@@ -253,20 +254,19 @@
             <div class="section__head" data-reveal>
               <p class="section__kicker">Destinasi</p>
               <h2 class="section__title" id="destinasi-title">
-                Temukan Keindahan di Setiap Sudut Lampung
+                Jelajahi Destinasi Unggulan Lampung
               </h2>
               <p class="section__desc">
-                Setiap destinasi memiliki cerita, keunikan, dan pengalaman berbeda. Pilih minatmu,
-                lalu baca panduan sebelum berangkat.
+                Kenali tempat-tempat istimewa yang menghadirkan keindahan alam dan cerita budaya Lampung.
               </p>
             </div>
 
             <div class="filter-group">
-              <span class="filter-group__label" id="dest-filter-label">Temukan wisata sesuai minatmu</span>
+              <span class="filter-group__label" id="dest-filter-label">Pilih kategori wisata</span>
               <ul class="chip-row" aria-labelledby="dest-filter-label">
                 <li>
                   <button class="chip" type="button" data-dest-filter="Semua" aria-pressed="true">
-                    Semua
+                    Semua Destinasi
                   </button>
                 </li>
                 <li>
@@ -290,13 +290,13 @@
                   </button>
                 </li>
                 <li>
-                  <button class="chip" type="button" data-dest-filter="Wisata Keluarga" aria-pressed="false">
-                    Wisata keluarga
+                  <button class="chip" type="button" data-dest-filter="Wisata Petualangan" aria-pressed="false">
+                    Petualangan
                   </button>
                 </li>
                 <li>
-                  <button class="chip" type="button" data-dest-filter="Wisata Petualangan" aria-pressed="false">
-                    Wisata petualangan
+                  <button class="chip" type="button" data-dest-filter="Wisata Keluarga" aria-pressed="false">
+                    Wisata Keluarga
                   </button>
                 </li>
                 <li>
@@ -641,6 +641,112 @@
         </div>
       </section>
 
+      <section class="spotlight" id="spotlight" aria-labelledby="spotlight-title" data-spotlight>
+        <div class="wrap spotlight__grid">
+          <div class="spotlight__media media" data-state="loading">
+            <img
+              src="assets/img/pahawang.jpg"
+              width="1920"
+              height="1280"
+              alt="Perairan jernih dan kawasan pulau Pulau Pahawang"
+              loading="lazy"
+              decoding="async"
+              data-spotlight-image
+            />
+            <p class="media__fallback">Foto destinasi gagal dimuat.</p>
+          </div>
+          <div class="spotlight__copy" data-reveal>
+            <p class="section__kicker">Destination spotlight</p>
+            <h2 class="section__title" id="spotlight-title" data-spotlight-title>
+              Pesona Pulau Pahawang
+            </h2>
+            <p class="spotlight__intro" data-spotlight-intro>
+              Pulau Pahawang mempertemukan air laut jernih, terumbu karang, dan pulau-pulau kecil
+              dalam pengalaman pesisir Lampung.
+            </p>
+            <dl class="spotlight__facts">
+              <div>
+                <dt>Daya tarik</dt>
+                <dd data-spotlight-attraction>Terumbu karang dan panorama laut</dd>
+              </div>
+              <div>
+                <dt>Aktivitas</dt>
+                <dd data-spotlight-activity>Snorkeling dan jelajah antarpulau</dd>
+              </div>
+              <div>
+                <dt>Pengalaman</dt>
+                <dd data-spotlight-benefit>Kenal ekosistem laut bersama pemandu setempat</dd>
+              </div>
+            </dl>
+            <div class="spotlight__controls">
+              <a class="btn btn--solid" data-spotlight-link href="destinations/pulau-pahawang.html">
+                Lihat detail destinasi
+              </a>
+              <div class="spotlight__arrows" aria-label="Pilih destinasi spotlight">
+                <button type="button" data-spotlight-prev aria-label="Destinasi sebelumnya">Sebelumnya</button>
+                <button type="button" data-spotlight-next aria-label="Destinasi berikutnya">Berikutnya</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section experiences" id="pengalaman" aria-labelledby="pengalaman-title">
+        <div class="wrap">
+          <div class="section__head experiences__head" data-reveal>
+            <p class="section__kicker">Temukan pengalaman</p>
+            <h2 class="section__title" id="pengalaman-title">Temukan Pengalaman Wisata Lampung</h2>
+            <p class="section__desc">
+              Mulai perjalanan dari aktivitas yang paling sesuai dengan minatmu.
+            </p>
+          </div>
+          <div class="experience-grid">
+            <a class="experience experience--wide" href="#destinasi" data-experience-filter="Wisata Bahari" data-reveal>
+              <div class="media" data-state="loading">
+                <img src="assets/img/pahawang.jpg" width="1920" height="1280" alt="Perairan dan pulau di Pahawang" loading="lazy" decoding="async" />
+                <p class="media__fallback">Foto pengalaman gagal dimuat.</p>
+              </div>
+              <span><strong>01</strong> Marine experience</span>
+            </a>
+            <a class="experience" href="#destinasi" data-experience-filter="Wisata Konservasi" data-reveal style="--i: 1">
+              <div class="media" data-state="loading">
+                <img src="assets/img/way-kambas.jpg" width="960" height="640" alt="Habitat alam Way Kambas" loading="lazy" decoding="async" />
+                <p class="media__fallback">Foto pengalaman gagal dimuat.</p>
+              </div>
+              <span><strong>02</strong> Nature &amp; wildlife</span>
+            </a>
+            <a class="experience" href="#budaya" data-reveal style="--i: 2">
+              <div class="media" data-state="loading">
+                <img src="assets/img/tari-sigeh.jpg" width="1280" height="720" alt="Tari penyambutan Lampung" loading="lazy" decoding="async" />
+                <p class="media__fallback">Foto pengalaman gagal dimuat.</p>
+              </div>
+              <span><strong>03</strong> Cultural experience</span>
+            </a>
+            <a class="experience" href="#umkm" data-reveal style="--i: 3">
+              <div class="media" data-state="loading">
+                <img src="assets/img/kopi.jpg" width="330" height="221" alt="Produk kopi Lampung" loading="lazy" decoding="async" />
+                <p class="media__fallback">Foto pengalaman gagal dimuat.</p>
+              </div>
+              <span><strong>04</strong> Gastronomy</span>
+            </a>
+            <a class="experience" href="#destinasi" data-experience-filter="Wisata Petualangan" data-reveal style="--i: 4">
+              <div class="media" data-state="loading">
+                <img src="assets/img/gigi-hiu.jpg" width="960" height="540" alt="Lanskap pesisir untuk fotografi dan petualangan" loading="lazy" decoding="async" />
+                <p class="media__fallback">Foto pengalaman gagal dimuat.</p>
+              </div>
+              <span><strong>05</strong> Adventure</span>
+            </a>
+            <a class="experience" href="#destinasi" data-experience-filter="Wisata Keluarga" data-reveal style="--i: 5">
+              <div class="media" data-state="loading">
+                <img src="assets/img/pantai-mutun.jpg" width="960" height="639" alt="Wisata keluarga di Pantai Mutun" loading="lazy" decoding="async" />
+                <p class="media__fallback">Foto pengalaman gagal dimuat.</p>
+              </div>
+              <span><strong>06</strong> Family experience</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
       <section class="section benefits" id="manfaat" aria-labelledby="manfaat-title">
         <div class="wrap">
           <div class="benefits__intro" data-reveal>
@@ -809,8 +915,8 @@
       <section class="section package-note" id="paket" aria-labelledby="paket-title">
         <div class="wrap package-note__grid">
           <div class="section__head" data-reveal>
-            <p class="section__kicker">Paket wisata</p>
-            <h2 class="section__title" id="paket-title">Rencanakan perjalanan dengan informasi yang jelas</h2>
+            <p class="section__kicker">Rangkaian perjalanan</p>
+            <h2 class="section__title" id="paket-title">Rangkaian Perjalanan Pilihan</h2>
             <p class="section__desc">
               Belum ada paket wisata dengan operator, rute, durasi, dan harga yang terverifikasi.
               Karena itu, kami belum menampilkan penawaran.
@@ -841,8 +947,8 @@
       <section class="umkm" id="umkm" aria-labelledby="umkm-title">
         <div class="wrap">
           <div class="section__head" data-reveal>
-            <p class="section__kicker">Dampak ekonomi lokal</p>
-            <h2 class="section__title" id="umkm-title">Jelajahi Lampung, Dukung Masyarakat Lokal</h2>
+            <p class="section__kicker">Discover local treasures</p>
+            <h2 class="section__title" id="umkm-title">Temukan Produk dan Karya Masyarakat Lokal</h2>
             <p class="section__desc">
               Dengan memilih pemandu, penginapan, transportasi, kuliner, kerajinan tapis, kopi, dan
               oleh-oleh lokal, wisatawan dapat mendukung usaha masyarakat setempat.
@@ -1002,7 +1108,7 @@
         <div class="wrap">
           <div class="section__head" data-reveal>
             <p class="section__kicker">Budaya dan cerita</p>
-            <h2 class="section__title" id="budaya-title">Lebih Dekat dengan Budaya Lampung</h2>
+            <h2 class="section__title" id="budaya-title">Kenali Budaya dan Cita Rasa Lampung</h2>
             <p class="section__desc">
               Catatan tentang tari, kain, kuliner, adat, dan sejarah yang membentuk cara masyarakat
               Lampung menyambut tamu.
@@ -1109,8 +1215,8 @@
       <section class="section section--tight" id="event" aria-labelledby="event-title">
         <div class="wrap">
           <div class="section__head" data-reveal>
-            <p class="section__kicker">Agenda</p>
-            <h2 class="section__title" id="event-title">Periksa Agenda Resmi Sebelum Berangkat</h2>
+            <p class="section__kicker">What's happening in Lampung?</p>
+            <h2 class="section__title" id="event-title">Agenda Perjalanan dan Acara Lampung</h2>
             <p class="section__desc">
               Jadwal dan pelaksanaan acara dapat berubah mengikuti penyelenggara.
             </p>
@@ -1308,7 +1414,7 @@
         </div>
 
         <div class="footer__bottom" data-reveal style="--i: 1">
-          <span>&copy; 2026 Explore Lampung. Halaman contoh untuk keperluan lomba desain web.</span>
+          <span>&copy; 2026 Explore Lampung. Portal informasi perjalanan Lampung.</span>
           <span>Periksa akses, tarif, jadwal, dan layanan melalui sumber resmi.</span>
         </div>
       </div>
@@ -1445,6 +1551,7 @@
     <script src="assets/js/features/dialogs.js" defer></script>
     <script src="assets/js/features/credits.js" defer></script>
     <script src="assets/js/features/hero-background.js" defer></script>
+    <script src="assets/js/features/portal.js" defer></script>
     <script src="assets/js/app.js" defer></script>
   </body>
 </html>
