@@ -22,6 +22,7 @@
       var y = window.scrollY || doc.documentElement.scrollTop;
       header.classList.toggle("is-stuck", y > 8);
       header.classList.toggle("is-compact", y > 96);
+      header.classList.toggle("is-at-hero", y < 80);
     };
 
     apply();

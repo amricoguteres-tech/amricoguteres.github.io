@@ -242,6 +242,38 @@
     });
   }
 
+  function initJourney() {
+    var journey = $("[data-journey]");
+    if (!journey) return;
+    var chapters = $$("[data-journey-chapter]", journey);
+    var markers = $$("[data-journey-marker]", journey);
+    if (!chapters.length) return;
+
+    function setActive(index) {
+      chapters.forEach(function (chapter, chapterIndex) {
+        chapter.classList.toggle("is-active", chapterIndex === index);
+      });
+      markers.forEach(function (marker, markerIndex) {
+        marker.classList.toggle("is-active", markerIndex === index);
+      });
+    }
+
+    setActive(0);
+    if (reduced || !("IntersectionObserver" in window)) return;
+
+    var observer = new IntersectionObserver(function (entries) {
+      var visible = entries
+        .filter(function (entry) { return entry.isIntersecting; })
+        .sort(function (a, b) { return b.intersectionRatio - a.intersectionRatio; })[0];
+      if (!visible) return;
+      setActive(chapters.indexOf(visible.target));
+    }, { threshold: [0.35, 0.55, 0.7], rootMargin: "-10% 0px -20% 0px" });
+
+    chapters.forEach(function (chapter) {
+      observer.observe(chapter);
+    });
+  }
+
   function initSpotlightScrollMotion() {
     if (reduced || window.innerWidth < 1180) return;
     var copy = $(".spotlight__copy");
@@ -266,6 +298,7 @@
     initCursorFollower();
     initActiveNav();
     initDestinationRail();
+    initJourney();
     initSpotlightScrollMotion();
     initPageTransition();
   }
